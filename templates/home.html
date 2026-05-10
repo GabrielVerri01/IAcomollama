@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <title>IA com Pesquisa</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='home.css') }}">
+</head>
+
+<body>
+  <h1>Essa é minha IA feita com Flask e Ollama</h1>
+
+  <form method="POST">
+    <input type="text" name="pergunta" placeholder="Digite sua pergunta" required autocomplete="off">
+    <button type="submit">Enviar</button>
+  </form>
+
+  {% if resposta %}
+  <h2>Resposta da IA:</h2>
+  <p>{{ resposta }}</p>
+  {% endif %}
+</body>
+
+</html>

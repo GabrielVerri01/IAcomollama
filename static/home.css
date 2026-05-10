@@ -1,0 +1,39 @@
+/* input {
+  display: block;
+  width: 300px;
+  padding: 10px;
+  margin-bottom: 0 auto 10px auto;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+body {
+  text-align: center;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+} */
+
+body {
+  text-align: center;
+  background-color: #121212;
+  color: white;
+  font-family: Arial;
+}
+
+input {
+  width: 400px;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+}
+
+button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
